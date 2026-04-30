@@ -1,0 +1,22 @@
+{
+  "name": "panchganga-oil-mill-website",
+  "version": "2.0.0",
+  "description": "Professional website for Panchganga Oil Mill - 100% Pure Cold-Pressed Oil",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "oil-mill",
+    "cold-pressed",
+    "organic",
+    "groundnut-oil",
+    "sesame-oil",
+    "sunflower-oil",
+    "pandharpur",
+    "maharashtra"
+  ],
+  "author": "Pro. Sangram Pawar",
+  "license": "ISC"
+}

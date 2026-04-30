@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Local storage
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+
+# Logs
+logs/
+*.log

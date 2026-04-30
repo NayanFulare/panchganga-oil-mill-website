@@ -1,49 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panchganga Oil Mill - 100% Pure Oil</title>
+    <meta name="description" content="Pro. Sangram Pawar - Panchganga Oil Mill. 100% pure, cold-pressed oil. Organic and chemical-free oil production.">
+    <meta name="keywords" content="oil mill, groundnut oil, sesame oil, sunflower oil, cold-pressed, Pandharpur">
+    <meta name="theme-color" content="#0B3D59">
+    
+    <title>पंचगंगा ऑईल मिल - 100% शुद्ध तेल | Panchganga Oil Mill</title>
+    
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
             <div class="logo">
-                <h2>पंचगंगा तेल मिल</h2>
+                <h1>पंचगंगा ऑईल मिल</h1>
                 <p>Panchganga Oil Mill</p>
             </div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home">होम</a></li>
+                <li><a href="#about">बद्दल</a></li>
+                <li><a href="#services">सेवा</a></li>
+                <li><a href="#why-us">का आमचा?</a></li>
+                <li><a href="#gallery">गॅलरी</a></li>
+                <li><a href="#contact">संपर्क</a></li>
+                <li><button class="language-toggle" onclick="toggleLanguage()">EN</button></li>
             </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1>प्रोप्रा. संघाम पवार</h1>
-                <h2>पंचगंगा आडिल मिल</h2>
-                <p class="tagline">100% शुद्ध तेल - गुणवत्ता का प्रतीक</p>
-                <p class="description">
-                    आम्च्याकडे सर्व प्रकारच्या तेल बिषापासून सेंद्रिय व शुद्ध पद्धतीने तेल काढून मिळेल। तसेच विकत मिळेल।
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-text animate-fade-in">
+                <h1 class="hero-title">पंचगंगा ऑईल मिल</h1>
+                <p class="hero-subtitle">सेंद्रिय व शुद्ध पद्धतीने तेल काढून मिळेल</p>
+                <div class="hero-badge">100% शुद्ध तेल</div>
+                <p class="hero-description">
+                    आमच्याकडे सर्व प्रकारच्या तेल बिषापासून सेंद्रिय व शुद्ध पद्धतीने<br>
+                    लकडी घाणीद्वारे तेल काढून मिळेल। तसेच विकत मिळेल।
                 </p>
-                <p class="highlight">
-                    आपल्या तेल बिया घेऊन वा शुद्ध तेल काढून घेऊन जावा।
-                </p>
-                <div class="cta-buttons">
-                    <button class="btn btn-primary">अधिक जाणून घ्या</button>
-                    <button class="btn btn-secondary">संपर्क करा</button>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">संपर्क करा</a>
+                    <a href="tel:7020531973" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> 7020531973
+                    </a>
+                </div>
+                <div class="hero-phone">
+                    <div class="phone-badge">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>7020531973</span>
+                    </div>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="oil-drop">100%</div>
-                <div class="oil-bottle"></div>
+            <div class="hero-image animate-slide-in">
+                <div class="oil-drop-animation">100%</div>
+                <p class="pure-label">PURE</p>
             </div>
         </div>
     </section>
@@ -51,62 +73,206 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2>आमच्या बद्दल</h2>
-            <div class="about-content">
+            <h2 class="section-title">आमच्या बद्दल</h2>
+            <div class="about-grid">
                 <div class="about-text">
-                    <h3>पंचगंगा आडिल मिल</h3>
+                    <h3>लकडी घाणीद्वारे तेल काढणे</h3>
                     <p>
-                        पंचगंगा आडिल मिल हे एक विश्वस्त नाव आहे तेल निर्माणात। आमरण गुणवत्ता आणि शुद्धता यावर आमरण लक्ष केंद्रित केलेले आहे।
+                        प्रोप्रा. संग्राम पवार यांचे पंचगंगा ऑईल मिल हे एक पारंपारिक तेल काढणारे उद्योग आहे जेथे
+                        आमच्या ग्राहकांचे बिया घेऊन सेंद्रिय व शुद्ध पद्धतीने लकडी घाणीद्वारे तेल काढून दिले जाते।
                     </p>
                     <p>
-                        आम्ही सर्व प्रकारच्या तेलांची निर्मिती करतो - मूंगफळीचे तेल, सोयाबीनचे तेल, सूर्यफूलचे तेल आणि इतर.
+                        आमच्या उद्देश्य आहे आपल्या ग्राहकांना सर्वोच्च गुणवत्तेचे, रासायनिक मुक्त आणि पूर्णपणे
+                        नैसर्गिक तेल पुरविणे जे त्यांचे आणि त्यांच्या कुटुंबाचे आरोग्य सुरक्षित ठेवते।
                     </p>
-                    <p>
-                        आमरण उद्देश आहे आपल्या ग्राहकांना शुद्ध आणि गुणवत्तेचे तेल उपलब्ध करणे।
-                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% शुद्ध व नैसर्गिक</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>रासायनिक मुक्त</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>परंपरागत लकडी घाणी</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>स्वच्छ व स्वच्छताशीर</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="about-features">
-                    <div class="feature">
-                        <h4>100% शुद्ध</h4>
-                        <p>कोणताही मिलावट नाही</p>
-                    </div>
-                    <div class="feature">
-                        <h4>आरोग्यकर</h4>
-                        <p>स्वास्थ्यासाठी फायदेशीर</p>
-                    </div>
-                    <div class="feature">
-                        <h4>सेंद्रिय पद्धत</h4>
-                        <p>प्राकृतिक तरीकाने निर्मित</p>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-oil-can"></i>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
-    <section id="products" class="products">
+    <!-- Services Section -->
+    <section id="services" class="services">
         <div class="container">
-            <h2>आमरण उत्पादन</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-icon">🥜</div>
-                    <h3>मूंगफळीचे तेल</h3>
-                    <p>शुद्ध आणि पौष्टिक मूंगफळीचे तेल</p>
+            <h2 class="section-title">आमची सेवा</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🥜</div>
+                    <h3>शेंगदाणा तेल</h3>
+                    <p>100% शुद्ध मूंगफळीचे तेल, लकडी घाणीद्वारे काढलेले</p>
+                    <a href="#contact" class="service-link">अधिक जाणूं →</a>
                 </div>
-                <div class="product-card">
-                    <div class="product-icon">🌻</div>
-                    <h3>सूर्यफूलचे तेल</h3>
-                    <p>स्वास्थ्यकर सूर्यफूलचे तेल</p>
+                <div class="service-card">
+                    <div class="service-icon">🌻</div>
+                    <h3>तीळ तेल</h3>
+                    <p>परंपरागत पद्धतीने काढलेले विशुद्ध तीळाचे तेल</p>
+                    <a href="#contact" class="service-link">अधिक जाणूं →</a>
                 </div>
-                <div class="product-card">
-                    <div class="product-icon">🌾</div>
-                    <h3>सोयाबीनचे तेल</h3>
-                    <p>पौष्टिक आणि शुद्ध सोयाबीनचे तेल</p>
+                <div class="service-card">
+                    <div class="service-icon">🌼</div>
+                    <h3>सूर्यफूल तेल</h3>
+                    <p>व्हिटामिन ई समृद्ध, आरोग्यकर सूर्यफूलाचे तेल</p>
+                    <a href="#contact" class="service-link">अधिक जाणूं →</a>
                 </div>
-                <div class="product-card">
-                    <div class="product-icon">🎯</div>
-                    <h3>तेल काढणे सेवा</h3>
-                    <p>आपल्या बियापासून तेल काढून घ्या</p>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>ग्राहक बिया सेवा</h3>
+                    <p>आपल्या बियांचा तेल काढून द्यावे - सोयीस्कर व विश्वस्त</p>
+                    <a href="#contact" class="service-link">बुकिंग करा →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏪</div>
+                    <h3>थेट विक्री</h3>
+                    <p>आमच्या मिलीवरून सरासरी भावांत तेल खरेदी करा</p>
+                    <a href="#contact" class="service-link">संपर्क करा →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚚</div>
+                    <h3>होम डिलिव्हरी</h3>
+                    <p>आपल्या घरी सरथेच तेल पोहोचवून द्यावे</p>
+                    <a href="#contact" class="service-link">ऑर्डर करा →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <h2 class="section-title">का आमचा निवडा?</h2>
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <div class="why-icon">✨</div>
+                    <h3>100% शुद्ध</h3>
+                    <p>कोणताही रंग, सुगंध किंवा रासायनिक पदार्थ नाही</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🌾</div>
+                    <h3>परंपरागत पद्धति</h3>
+                    <p>लकडी घाणीद्वारे तेल काढणे - आरोग्यकर व पौष्टिक</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🏥</div>
+                    <h3>स्वच्छताशीर प्रक्रिया</h3>
+                    <p>उच्च मानदंडाची स्वच्छता व स्वच्छता राखली जाते</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">💰</div>
+                    <h3>पारदर्शक भाव</h3>
+                    <p>न्यायसंगत व सरासरी भाव सर्वांसाठी</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
+                    <h3>विश्वस्त सेवा</h3>
+                    <p>स्थानिक ग्राहकांचा विश्वास व संबंध</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">⏰</div>
+                    <h3>वेळेवर सेवा</h3>
+                    <p>समयेवर तेल काढून दिले जाते</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">आमची गॅलरी</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Oil+Bottles" alt="तेलाच्या बाटल्या">
+                    <p>तेलाच्या बाटल्या</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Groundnuts" alt="मूंगफळी">
+                    <p>मूंगफळी</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Oil+Mill" alt="तेल मिल">
+                    <p>तेल मिल</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Production" alt="उत्पादन">
+                    <p>उत्पादन प्रक्रिया</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Seeds" alt="बिया">
+                    <p>विविध बिया</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x250?text=Store" alt="दुकान">
+                    <p>आमची दुकान</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <h2 class="section-title">आमचे स्थान</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>आमचा पत्ता</h3>
+                    <p>
+                        <strong>फुलारे वस्ती</strong><br>
+                        पंढरपूर-टेंभुर्णी रोड<br>
+                        गुरसाळे ता. पंढरपूर<br>
+                        महाराष्ट्र, भारत
+                    </p>
+                    <a href="https://maps.google.com/?q=Fulaare+Vasti+Gurusalye+Pandharpur" target="_blank" class="btn btn-primary">
+                        <i class="fas fa-directions"></i> दिशा घ्या
+                    </a>
+                </div>
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3793.8247647386847!2d75.32444!3d17.67851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcf9d5a5b5b5b5b%3A0x5b5b5b5b5b5b5b5b!2sPandharpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">ग्राहकांचे मत</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"खरोखरीच शुद्ध आणि अच्छे गुणवत्तेचे तेल मिळाले. सर्व कुटुंबीयांना हीच सेवा पाहिजे."</p>
+                    <p class="testimonial-author">- राज शर्मा</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"पारंपारिक पद्धतीने काढलेले तेल. आरोग्य लाभ दिसून आले फक्त दोन महीन्यात."</p>
+                    <p class="testimonial-author">- सुनीता वर्मा</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"आमचे बिया सोयीस्कपणे काढून दिले. खरोखरीच विश्वास्य सेवा मिळाली."</p>
+                    <p class="testimonial-author">- अजय पटेल</p>
                 </div>
             </div>
         </div>
@@ -115,38 +281,67 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>आमच्याशी संपर्क साधा</h2>
-            <div class="contact-content">
+            <h2 class="section-title">आमच्याशी संपर्क साधा</h2>
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="आपले नाव" name="name" required>
+                        <input type="tel" placeholder="मोबाईल नंबर" name="mobile" required>
+                        <select name="service" required>
+                            <option value="">सेवा निवडा</option>
+                            <option value="groundnut">शेंगदाणा तेल</option>
+                            <option value="sesame">तीळ तेल</option>
+                            <option value="sunflower">सूर्यफूल तेल</option>
+                            <option value="custom">ग्राहक बिया</option>
+                            <option value="other">इतर</option>
+                        </select>
+                        <textarea placeholder="आपला संदेश" name="message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">संदेश पाठवा</button>
+                    </form>
+                </div>
                 <div class="contact-info">
                     <div class="contact-item">
-                        <h3>📞 फोन</h3>
-                        <p><a href="tel:7020531973">7020531973</a></p>
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>फोन</h4>
+                            <a href="tel:7020531973">7020531973</a>
+                        </div>
                     </div>
                     <div class="contact-item">
-                        <h3>📍 पता</h3>
-                        <p>
-                            फुलारे वस्ती, पंढरपूर-देशमुखी रोड,<br>
-                            गुरुसाळे ता. पंढरपूर
-                        </p>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>पत्ता</h4>
+                            <p>फुलारे वस्ती, पंढरपूर-टेंभुर्णी रोड, गुरसाळे ता. पंढरपूर</p>
+                        </div>
                     </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <input type="text" placeholder="आपले नाव" required>
-                        <input type="email" placeholder="ईमेल" required>
-                        <textarea placeholder="संदेश" rows="5" required></textarea>
-                        <button type="submit" class="btn btn-primary">पाठवा</button>
-                    </form>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>व्यवहार काल</h4>
+                            <p>सोमवार - शनिवार: 9:00 AM - 6:00 PM</p>
+                            <p>रविवार: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/917020531973" class="float-btn whatsapp" target="_blank" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:7020531973" class="float-btn phone" title="फोन करा">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Panchganga Oil Mill. सर्व हक्क सुरक्षित.</p>
-            <p>प्रोप्रा. संघाम पवार</p>
+            <p>&copy; 2026 पंचगंगा ऑईल मिल - प्रोप्रा. संग्राम पवार. सर्व हक्क सुरक्षित.</p>
+            <p>वेबसाइट: www.panchgangaoilmill.com | ईमेल: info@panchgangaoilmill.com</p>
         </div>
     </footer>
 
